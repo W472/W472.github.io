@@ -78,7 +78,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="tagline">WDR · Wu Daoren</div>
   <h1>吴道仁<span class="accent"> / 把模型放进能跑通的产品链路</span></h1>
   <p class="lead">计算机科学与技术本科（2027 届）。做大模型应用与 Python 后端：检索增强、工具调用、状态图编排、失败降级与回归验证都有对应实现，不止于提示词试验。目标岗位：AI 应用开发 / 智能体开发（成都，2026.12 起可全职实习 6 个月）。</p>
-  <div class="chips"><span class="chip">大模型应用</span><span class="chip">检索增强 RAG</span><span class="chip">智能体编排</span><span class="chip">Python 后端</span><span class="chip">模型评估</span><span class="chip">知识追踪</span></div>
+  <div class="chips"><span class="chip">大模型应用</span><span class="chip">检索增强 RAG</span><span class="chip">LangChain / LangGraph</span><span class="chip">智能体编排</span><span class="chip">多模态</span><span class="chip">Python 后端</span><span class="chip">模型评估</span><span class="chip">知识追踪</span></div>
   <div class="btns">
     <a class="btn primary" href="https://github.com/W472" target="_blank" rel="noopener">GitHub 主页</a>
     <a class="btn" href="mailto:2037432124@qq.com">2037432124@qq.com</a>
@@ -86,16 +86,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </div></header>
 <div class="wrap"><div class="stats">
-  <div class="stat"><b>11</b><span>个工具函数</span></div>
-  <div class="stat"><b>2580</b><span>场比赛数据</span></div>
+  <div class="stat"><b>15</b><span>个工具函数</span></div>
+  <div class="stat"><b>3451</b><span>场比赛数据</span></div>
   <div class="stat"><b>1290</b><span>场时间前向验证</span></div>
-  <div class="stat"><b>30+</b><span>个后端接口</span></div>
+  <div class="stat"><b>57</b><span>条 AI 术语库</span></div>
 </div></div>
 <main class="wrap">
   <section><h2>精选项目<em>Featured</em></h2><p class="sub">每个项目都有独立演示页：问题、做法、指标、界面录屏与本机复跑命令。</p><div class="grid">
-<div class="card"><div class="k">概率模型 + 大模型助手</div><h3>足球赛前概率预测系统</h3><p>把胜平负与比分从三个独立模型统一到一致口径：先解决「主胜概率四成、比分预测却说不通」的中间量缺失，再让大模型只做调度与解释。</p>
+<div class="card"><div class="k">概率模型 + 大模型助手</div><h3>足球赛前概率预测系统</h3><p>把胜平负与比分从三个独立模型统一到一致口径；助手侧用 LangChain LCEL 组链、LangGraph 状态图编排 15 个工具，含多模态图片理解、57 条术语库与 Bootstrap / DM 评测治理。</p>
 <div class="links"><a href="https://w472.github.io/football-match-prediction/" target="_blank" rel="noopener">查看演示 →</a><a href="https://github.com/W472/football-match-prediction" target="_blank" rel="noopener">源码</a></div></div>
-<div class="card"><div class="k">毕业设计 · 三端系统</div><h3>高校学业预警与智能学习助手</h3><p>学期中就用答题序列出预警名单，而不是等期末成绩出来才动手；知识追踪出掌握度，LightGBM 出风险分级。</p>
+<div class="card"><div class="k">毕业设计 · 三端系统</div><h3>高校学业预警与智能学习助手</h3><p>学期中就用答题序列出预警名单：SimpleKT 加行为软门控与先修约束（AUC 0.7758 → 0.8052），LightGBM 出风险分级（召回 0.886 / F1 0.855）。源码、训练产物与指标口径全部公开。</p>
 <div class="links"><a href="https://w472.github.io/academic-warning-assistant/" target="_blank" rel="noopener">查看演示 →</a><a href="https://github.com/W472/academic-warning-assistant" target="_blank" rel="noopener">源码</a></div></div>
 <div class="card"><div class="k">FastAPI + BKT + 自适应排程</div><h3>考研学习路径规划系统</h3><p>把复习计划从「制定一周就失效」改成按天可调整：掌握度随答题更新，新用户冷启动权重从 0.30 升到 0.66。</p>
 <div class="links"><a href="https://w472.github.io/kaoyan-learning-path/" target="_blank" rel="noopener">查看演示 →</a><a href="https://github.com/W472/kaoyan-learning-path" target="_blank" rel="noopener">源码</a></div></div>
@@ -108,7 +108,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="links"><a href="https://w472.github.io/math-modeling-competitions/" target="_blank" rel="noopener">查看演示 →</a><a href="https://github.com/W472/math-modeling-competitions" target="_blank" rel="noopener">源码</a></div></div></div></section>
   <section><h2>其他项目<em>Others</em></h2><p class="sub">项目集内的工具型项目，统一分层、各配 README，均可本地一键启动。</p><div class="rows"><div class="row"><b>book-management-system</b><span>图书管理系统 · Vue3 + Flask 前后端分离，JWT 鉴权、借还逾期与 ECharts 统计</span><a href="https://w472.github.io/book-management-system/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/book-management-system" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>kaoyan-study-monitor</b><span>考研四科自律监督 · 任务、专注计时、错题、模考与复习节点（Flask）</span><a href="https://w472.github.io/kaoyan-study-monitor/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/kaoyan-study-monitor" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>python-cli-toolbox</b><span>MyCLI 命令行工具箱 · 批量重命名、文件检索、日志词频、密码生成（Click）</span><a href="https://w472.github.io/python-cli-toolbox/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/python-cli-toolbox" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>auto-backup-tool_W472</b><span>增量备份工具 · 比对源目录与备份目录，只复制新增与修改文件</span><a href="https://w472.github.io/auto-backup-tool_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/auto-backup-tool_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>qr-generator_W472</b><span>在线二维码生成 · 自定义颜色尺寸、一键下载</span><a href="https://w472.github.io/qr-generator_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/qr-generator_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>file-renamer_W472</b><span>批量重命名 · 前后缀、替换、正则、编号，带预览与冲突检测</span><a href="https://w472.github.io/file-renamer_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/file-renamer_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>crypto_tool_W472</b><span>加解密工具箱 · 文本与文件、多算法组合、Web 与 API 双入口</span><a href="https://w472.github.io/crypto_tool_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/crypto_tool_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>ascii-art-app_W472</b><span>图片转字符画 · 上传后后端处理并回传</span><a href="https://w472.github.io/ascii-art-app_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/ascii-art-app_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>simple-calc</b><span>安全表达式计算器 · 统一 Web API + 三种前端</span><a href="https://w472.github.io/simple-calc/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/simple-calc" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>rock-paper-scissors</b><span>石头剪刀布 · Flask + 原生 JS，实时记分</span><a href="https://w472.github.io/rock-paper-scissors/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/rock-paper-scissors" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>guess_number_game_W472</b><span>猜数字 · Flask + SQLite 全栈小游戏</span><a href="https://w472.github.io/guess_number_game_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/guess_number_game_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div><div class="row"><b>robot_project_W472</b><span>医疗生命体征合成数据生成脚本</span><a href="https://w472.github.io/robot_project_W472/" target="_blank" rel="noopener">演示页</a><a href="https://github.com/W472/robot_project_W472" target="_blank" rel="noopener" style="margin-left:16px">仓库</a></div></div></section>
   <section><h2>关于这个主页<em>About</em></h2>
-    <div class="note">所有页面为纯静态 GitHub Pages，无外部依赖；演示素材由本机运行截取。项目代码按目录分层组织，仓库内 README 含启动步骤、测试账号与常见报错。学术项目（毕业设计）与团队科研项目仅公开设计说明与演示，源码与论文按学校与团队约定处理。</div>
+    <div class="note">所有页面为纯静态 GitHub Pages，无外部依赖；演示素材由本机运行截取。项目代码按目录分层组织，仓库内 README 含启动步骤、测试账号与常见报错。毕业设计已公开源码、训练产物与指标口径（数据为模拟演示集，论文主结论待公开集实验）；团队科研项目仅公开我负责的接口与交付部分，Java 侧由团队实现。</div>
   </section>
 </main>
 <footer><div class="wrap"><span>吴道仁 WDR · 贵州黔南科技学院 计算机科学与技术 · 2027 届</span><span><a href="https://github.com/W472" target="_blank" rel="noopener">GitHub @W472</a></span></div></footer>
